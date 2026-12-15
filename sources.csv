@@ -1,0 +1,78 @@
+source_ip,asn_name,country,first_seen,last_seen,requests,distinct_paths,decoys_hit,requests_at_non_iis_decoys,user_agent_family,payload_class,input_from_request_header,downloads,ja4
+107.172.10.154,HostPapa,US,2026-12-10T18:52:09Z,2026-12-11T10:48:45Z,8,8,3,8,browser-like,command,yes,no,t13i301100_1d37bd780c83_ecd0401ec68b
+211.101.235.236,Cloud Computing Corporation,CN,2026-12-11T09:35:04Z,2026-12-13T15:03:12Z,177,177,2,0,none,command,yes,yes,
+185.29.186.28,AKNET Ltd.,KG,2026-12-11T16:50:54Z,2026-12-11T16:50:58Z,18,18,1,18,bare-mozilla,verification,no,no,
+183.82.35.175,Atria Convergence Technologies Pvt. Ltd. Broadband Internet Service Provider INDIA,IN,2026-12-11T16:58:41Z,2026-12-11T16:58:47Z,18,18,1,18,bare-mozilla,verification,no,no,
+185.124.207.111,Phone Pulse Ltd,IE,2026-12-11T17:07:24Z,2026-12-11T17:07:45Z,54,54,3,36,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_f28add8e7af0
+130.12.182.25,VPS Dedicated LLC,SI,2026-12-11T18:35:58Z,2026-12-13T22:26:01Z,88,88,2,0,browser-like,command,yes,no,
+211.101.239.28,Cloud Computing Corporation,CN,2026-12-11T23:24:21Z,2026-12-11T23:24:28Z,16,16,1,0,none,verification,no,no,
+89.148.54.209,Beyon B.s.c.,BH,2026-12-12T00:23:00Z,2026-12-12T00:23:11Z,18,18,1,18,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_2dae41c691ec
+103.1.210.21,CHT Compamy Ltd,VN,2026-12-12T02:17:10Z,2026-12-12T02:17:26Z,18,18,1,18,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_2dae41c691ec
+210.4.77.73,BDCOM Online Limited,BD,2026-12-12T02:56:36Z,2026-12-12T02:56:58Z,36,36,2,18,bare-mozilla,verification,no,no,
+167.99.35.158,"DigitalOcean, LLC",NL,2026-12-12T03:00:20Z,2026-12-12T03:12:29Z,539,539,1,539,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+79.124.60.210,Tamatiya EOOD,BG,2026-12-12T05:40:09Z,2026-12-12T05:40:13Z,55,55,1,0,nemesiis-cve-2026-142748-poc,verification,no,no,
+103.36.80.140,Gujarat Telelink Pvt Ltd,IN,2026-12-12T05:44:17Z,2026-12-12T05:44:37Z,5,5,1,5,bare-mozilla,verification,no,no,
+164.160.147.70,Ion Telecom and Technology,LY,2026-12-12T07:52:11Z,2026-12-12T07:52:18Z,70,70,1,0,none,verification,no,no,
+134.209.194.105,"DigitalOcean, LLC",NL,2026-12-12T09:24:43Z,2026-12-12T09:37:10Z,539,539,1,0,nemesiis-go,verification,no,no,
+159.223.213.65,"DigitalOcean, LLC",NL,2026-12-12T09:49:26Z,2026-12-12T10:02:58Z,539,539,1,0,nemesiis-go,verification,no,no,
+167.71.76.59,"DigitalOcean, LLC",NL,2026-12-12T11:47:52Z,2026-12-12T12:07:18Z,539,539,1,539,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+101.43.83.89,Shenzhen Tencent Computer Systems Company Limited,CN,2026-12-12T13:34:09Z,2026-12-12T13:34:53Z,70,70,1,0,none,verification,no,no,
+213.96.24.218,Telefonica De Espana S.a.u.,ES,2026-12-12T13:46:27Z,2026-12-12T13:49:48Z,6,6,1,6,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_2dae41c691ec
+165.232.83.182,"DigitalOcean, LLC",NL,2026-12-12T13:46:45Z,2026-12-12T13:57:42Z,539,539,1,0,nemesiis-go,verification,no,no,
+146.190.226.118,"DigitalOcean, LLC",NL,2026-12-12T14:18:19Z,2026-12-12T14:34:17Z,539,539,1,539,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+185.61.248.162,Cloud Networks B.V.,NL,2026-12-12T14:25:43Z,2026-12-12T14:26:07Z,54,54,3,36,bare-mozilla,verification,no,no,t12i300600_d8bbeba6d09a_f28add8e7af0
+78.141.233.121,"The Constant Company, LLC",GB,2026-12-12T14:30:14Z,2026-12-12T14:32:58Z,34,34,2,34,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_2dae41c691ec
+91.121.223.40,OVH SAS,FR,2026-12-12T17:45:20Z,2026-12-12T17:45:26Z,54,54,1,0,nemesiis-cve-2026-142748-poc,verification,no,no,
+168.144.137.247,"DigitalOcean, LLC",SG,2026-12-12T19:09:37Z,2026-12-13T01:01:37Z,114,114,2,0,browser-like,loader,yes,yes,
+138.121.13.26,LIBERTY NETWORKS DE COLOMBIA S.A.S,CO,2026-12-12T19:43:06Z,2026-12-12T19:43:12Z,2,2,1,2,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_f28add8e7af0
+138.121.13.24,LIBERTY NETWORKS DE COLOMBIA S.A.S,CO,2026-12-12T19:43:06Z,2026-12-12T19:43:19Z,5,5,1,5,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_f28add8e7af0
+138.121.13.25,LIBERTY NETWORKS DE COLOMBIA S.A.S,CO,2026-12-12T19:43:07Z,2026-12-12T19:43:18Z,7,7,1,7,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_f28add8e7af0
+138.121.13.27,LIBERTY NETWORKS DE COLOMBIA S.A.S,CO,2026-12-12T19:43:08Z,2026-12-12T19:43:16Z,4,4,1,4,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_f28add8e7af0
+103.198.154.70,PLAY BROADBAND (PRIVATE) LIMITED,PK,2026-12-12T21:53:22Z,2026-12-12T21:54:13Z,18,18,1,18,bare-mozilla,verification,no,no,
+198.211.104.54,"DigitalOcean, LLC",US,2026-12-13T02:54:50Z,2026-12-13T06:38:57Z,113,113,2,0,browser-like,loader,yes,yes,
+81.23.188.38,InfoLada Ltd,RU,2026-12-13T04:50:09Z,2026-12-13T04:54:26Z,67,67,3,36,bare-mozilla,command,yes,yes,t12i260600_96b0c9e572aa_f28add8e7af0
+167.99.45.48,"DigitalOcean, LLC",NL,2026-12-13T05:29:41Z,2026-12-13T05:29:45Z,6,6,1,0,nemesiis-go,command,yes,no,
+103.171.180.17,QTIME BUSINESSES PRIVATE LIMITED,IN,2026-12-13T06:30:05Z,2026-12-13T06:30:20Z,18,18,1,18,bare-mozilla,verification,no,no,t12i300600_d8bbeba6d09a_f28add8e7af0
+143.244.55.93,Datacamp Limited,RO,2026-12-13T06:46:41Z,2026-12-13T21:15:52Z,5,5,3,4,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+143.244.55.205,Datacamp Limited,RO,2026-12-13T06:46:42Z,2026-12-13T21:15:54Z,3,3,2,3,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+143.244.55.139,Datacamp Limited,RO,2026-12-13T06:46:42Z,2026-12-13T06:46:50Z,4,4,1,4,nemesiis-go,verification,no,no,
+143.244.55.153,Datacamp Limited,RO,2026-12-13T06:46:44Z,2026-12-13T21:16:38Z,3,3,2,3,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+143.244.55.176,Datacamp Limited,RO,2026-12-13T06:46:45Z,2026-12-13T21:15:59Z,4,4,3,3,nemesiis-go,command,yes,no,t13i131000_f57a46bbacb6_e5728521abd4
+143.244.55.77,Datacamp Limited,RO,2026-12-13T06:46:48Z,2026-12-13T21:16:34Z,3,3,3,2,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+143.244.55.251,Datacamp Limited,RO,2026-12-13T06:46:49Z,2026-12-13T21:16:11Z,7,7,3,5,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+167.71.66.220,"DigitalOcean, LLC",NL,2026-12-13T06:49:47Z,2026-12-13T19:57:20Z,1078,1078,2,1078,nemesiis-go,verification,no,no,
+103.94.227.35,Racks Central Pte Ltd,SG,2026-12-13T07:14:01Z,2026-12-13T07:14:13Z,5,5,1,0,nemesiis-go,verification,no,no,
+51.89.21.187,OVH SAS,GB,2026-12-13T08:57:50Z,2026-12-13T08:57:50Z,1,1,1,0,nemesiis-cve-2026-142748-poc,verification,no,no,
+88.38.46.158,TIM,IT,2026-12-13T09:13:51Z,2026-12-13T09:13:51Z,1,1,1,0,nemesiis-cve-2026-142748-poc,verification,no,no,
+5.189.159.37,Contabo GmbH,FR,2026-12-13T09:58:29Z,2026-12-14T13:40:56Z,31,31,1,31,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+54.36.62.45,OVH SAS,FR,2026-12-13T12:09:41Z,2026-12-13T12:09:47Z,54,54,1,0,nemesiis-cve-2026-142748-poc,command,yes,no,
+178.62.225.182,"DigitalOcean, LLC",NL,2026-12-13T12:11:41Z,2026-12-13T12:26:20Z,539,539,1,539,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+135.148.169.50,OVH SAS,US,2026-12-13T13:04:26Z,2026-12-13T23:22:34Z,108,108,1,0,nemesiis-cve-2026-142748-poc,command,yes,no,
+43.133.180.96,"Tencent Building, Kejizhongyi Avenue",JP,2026-12-13T14:05:33Z,2026-12-13T19:43:35Z,16,16,2,16,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+89.37.100.215,,US,2026-12-13T16:00:30Z,2026-12-13T16:00:36Z,18,18,1,18,bare-mozilla,verification,no,no,
+143.244.55.21,Datacamp Limited,RO,2026-12-13T17:12:04Z,2026-12-13T21:16:12Z,2,2,2,1,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+132.243.219.70,Baxet Group Inc.,NL,2026-12-13T17:39:45Z,2026-12-13T17:40:32Z,104,104,1,0,nemesiis-cve-2026-142748-c/1.0,command,yes,yes,
+188.166.101.82,"DigitalOcean, LLC",NL,2026-12-13T18:36:53Z,2026-12-13T18:49:04Z,539,539,1,539,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+143.244.55.162,Datacamp Limited,RO,2026-12-13T21:15:58Z,2026-12-13T21:16:20Z,3,3,1,3,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+206.189.1.160,"DigitalOcean, LLC",NL,2026-12-13T22:05:44Z,2026-12-13T22:05:47Z,6,6,1,0,nemesiis-go,command,yes,no,
+89.40.145.75,Dataspace P.s.a.,PL,2026-12-13T23:47:36Z,2026-12-14T00:20:55Z,80,80,1,0,nemesiis-cve-2026-142748-poc,command,yes,no,
+145.239.11.2,OVH SAS,FR,2026-12-14T00:09:53Z,2026-12-14T00:09:53Z,1,1,1,0,nemesiis-cve-2026-142748-poc,verification,no,no,
+43.248.103.121,AS Number for CHINANET jiangsu province backbone,CN,2026-12-14T02:28:50Z,2026-12-14T02:29:05Z,20,20,1,20,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_f28add8e7af0
+202.79.60.37,WorldLink Communications Pvt Ltd,NP,2026-12-14T05:24:26Z,2026-12-14T05:24:27Z,2,2,1,2,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_2dae41c691ec
+154.12.226.56,Contabo Inc.,US,2026-12-14T06:06:34Z,2026-12-14T06:07:01Z,44,44,1,44,bare-mozilla,verification,no,no,t12i300600_d8bbeba6d09a_f28add8e7af0
+178.128.255.164,"DigitalOcean, LLC",NL,2026-12-14T06:23:58Z,2026-12-14T06:31:01Z,161,161,1,161,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+144.79.227.240,ICSDC PRIVATE LIMITED,IN,2026-12-14T09:31:33Z,2026-12-14T09:38:22Z,82,82,3,36,bare-mozilla,command,yes,yes,
+64.120.114.137,LEASEWEB HONG KONG LIMITED,HK,2026-12-14T10:32:30Z,2026-12-14T10:32:34Z,3,3,1,3,bare-mozilla,verification,no,no,
+185.181.8.183,Kamatera Inc,NL,2026-12-14T12:21:28Z,2026-12-14T12:30:24Z,22,22,1,0,bare-mozilla,command,yes,yes,
+185.135.55.171,IP-Projects GmbH & Co. KG,DE,2026-12-14T12:34:26Z,2026-12-14T12:34:40Z,43,43,1,43,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_2dae41c691ec
+162.248.54.164,"GIGAS HOSTING USA, LLC",US,2026-12-14T13:20:49Z,2026-12-14T13:21:01Z,18,18,1,18,bare-mozilla,verification,no,no,t12i210600_76e208dd3e22_f28add8e7af0
+185.189.167.74,JSC Selectel,RU,2026-12-14T13:40:31Z,2026-12-14T13:40:36Z,18,18,1,18,bare-mozilla,verification,no,no,t12i260600_96b0c9e572aa_2dae41c691ec
+122.161.51.128,"Bharti Airtel Ltd., Telemedia Services",IN,2026-12-14T15:05:09Z,2026-12-14T15:06:21Z,51,51,2,22,bare-mozilla,command,yes,yes,t12i210600_76e208dd3e22_2dae41c691ec
+188.166.11.25,"DigitalOcean, LLC",NL,2026-12-14T15:31:36Z,2026-12-14T15:51:40Z,539,539,1,539,nemesiis-go,verification,no,no,t13i131000_f57a46bbacb6_e5728521abd4
+163.223.55.34,PT Jelajah Media Komunikasi,ID,2026-12-14T18:11:53Z,2026-12-14T18:11:54Z,3,3,1,0,none,verification,no,no,
+85.234.128.153,Team Blue Carrier Limited,GB,2026-12-14T21:31:18Z,2026-12-14T21:31:18Z,3,3,1,0,none,verification,no,no,
+176.123.6.128,Alexhost Srl,MD,2026-12-14T22:17:55Z,2026-12-15T04:52:16Z,141,141,2,0,none,verification,no,no,
+175.178.238.26,Shenzhen Tencent Computer Systems Company Limited,CN,2026-12-14T22:55:35Z,2026-12-14T22:55:37Z,4,4,1,0,none,verification,no,no,
+147.79.114.76,Hostinger International Limited,FR,2026-12-14T22:57:52Z,2026-12-14T22:57:52Z,3,3,1,0,none,verification,no,no,
+139.9.205.180,Huawei Cloud Service data center,CN,2026-12-15T02:17:05Z,2026-12-15T02:17:08Z,8,8,1,0,none,verification,no,no,
+49.255.13.178,Vocus Connect International Backbone,AU,2026-12-15T02:23:11Z,2026-12-15T02:23:12Z,3,3,1,0,none,verification,no,no,
