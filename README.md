@@ -9,7 +9,7 @@ from 77 source addresses, between 2026-12-10 18:52 UTC and 2026-12-15 04:52 UTC.
 |---|---|
 | [sources.csv](sources.csv) | One row per source address: network, first and last seen, request counts, tool family, payload class, JA4. |
 | [addresses.txt](addresses.txt) | The same 77 addresses, one per line, for a blocklist. |
-| [indicators.md](indicators.md) | Everything that is not an address: stage URL and hash, user agents, JA4, path and payload markers. |
+| [indicators.md](indicators.md) | Everything that is not an address: stage URL and hashes, user agents, JA4, path and payload markers, and what a static analysis of the stage found (host artefacts, network beacon, recovery notes). |
 | [queries.sql](queries.sql) | Six queries to find and class the same traffic in your own web logs. |
 
 ## Read this before you block anything
@@ -52,7 +52,7 @@ The classes come from reading what was sent. We did not run any of it.
 - No request text. The payloads are described by what they do. Working requests are in
   the public write-ups of the vulnerability and add nothing to a blocklist.
 - Nothing about which decoys were hit or how they answered.
-- The stage file itself. Its hash is in `indicators.md`.
+- The stage file itself, and its decompiled source. Hashes are in `indicators.md`.
 
 ## Using the queries
 
